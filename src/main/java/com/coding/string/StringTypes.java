@@ -51,6 +51,7 @@ public class StringTypes{
 					sj1.add("4");
 					sj1.add("5");
 	   System.out.println(sj1);
+sh1.add("5");
 	   
 	   String str = "1296";
 	   int parseInt = Integer.parseInt(str);
@@ -69,6 +70,7 @@ public class StringTypes{
 	}
 	
 	public static void main(String[] args) {
+System.out.println("String classes");
 		strTypes();
 		
 	}
